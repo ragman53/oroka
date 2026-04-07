@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "issues": [
+    {
+      "type": "file",
+      "name": "src-tauri/target/aarch64-linux-android/debug/build/oroka-19439f12c25fda0e/out/__global-api-script.js",
+      "file": "src-tauri/target/aarch64-linux-android/debug/build/oroka-19439f12c25fda0e/out/__global-api-script.js"
+    },
+    {
+      "type": "dependency",
+      "name": "@tauri-apps/plugin-opener",
+      "file": "package.json",
+      "line": 17
+    }
+  ],
+  "unusedExports": [],
+  "unusedFiles": [
+    {
+      "type": "file",
+      "name": "src-tauri/target/aarch64-linux-android/debug/build/oroka-19439f12c25fda0e/out/__global-api-script.js",
+      "file": "src-tauri/target/aarch64-linux-android/debug/build/oroka-19439f12c25fda0e/out/__global-api-script.js"
+    }
+  ],
+  "unusedDeps": [
+    {
+      "type": "dependency",
+      "name": "@tauri-apps/plugin-opener",
+      "file": "package.json",
+      "line": 17
+    }
+  ],
+  "unlistedDeps": [],
+  "summary": "Found 2 issues"
+}

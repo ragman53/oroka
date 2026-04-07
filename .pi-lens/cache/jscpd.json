@@ -1,0 +1,584 @@
+{
+  "success": true,
+  "clones": [
+    {
+      "fileA": "src-tauri/gen/android/app/src/main/java/com/devuser/oroka/generated/RustWebChromeClient.kt",
+      "startA": 161,
+      "fileB": "src-tauri/gen/android/app/src/main/java/com/devuser/oroka/generated/RustWebChromeClient.kt",
+      "startB": 131,
+      "lines": 14,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/gen/android/app/src/main/java/com/devuser/oroka/generated/RustWebChromeClient.kt",
+      "startA": 218,
+      "fileB": "src-tauri/gen/android/app/src/main/java/com/devuser/oroka/generated/RustWebChromeClient.kt",
+      "startB": 172,
+      "lines": 22,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/zerovec-b8959f708f6ed02f.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/zerovec-09e04e87eb9f54fb.d",
+      "startB": 5,
+      "lines": 26,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/zerotrie-1ef5aa29e72145d9.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/zerotrie-5fa6d40237893b0c.d",
+      "startB": 5,
+      "lines": 17,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/yoke-ff20cf3ee5bb0075.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/yoke-ed51aaf08b3a73d0.d",
+      "startB": 5,
+      "lines": 11,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/writeable-9077eb160a1684b2.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/writeable-a01ffda26cde7790.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/winnow-71a2f174c00c4584.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/winnow-aa2ac42756770858.d",
+      "startB": 5,
+      "lines": 30,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/winnow-06f26f37f6c0d434.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/winnow-92aabd11a2913021.d",
+      "startB": 5,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/winnow-06f26f37f6c0d434.d",
+      "startA": 13,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/winnow-92aabd11a2913021.d",
+      "startB": 11,
+      "lines": 10,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/walkdir-da2c001b7e5eddd2.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/walkdir-1aec8ad4c181a1ad.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/uuid-d97cc5e426d2579d.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/uuid-d784077672b13ee8.d",
+      "startB": 5,
+      "lines": 11,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/urlpattern-311b7bcfa2cc098e.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/urlpattern-655aeeefb102b2d4.d",
+      "startB": 5,
+      "lines": 12,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/url-dd568590297e0b61.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/url-dc6c68c2dda2cba5.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/unic_ucd_version-af537fd957572aa1.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/unic_ucd_version-da3a107e2786d87c.d",
+      "startB": 5,
+      "lines": 10,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/unic_ucd_ident-0907283545a24bd7.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/unic_ucd_ident-35e556d773f854bb.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/unic_common-031b1287334a4316.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/unic_common-043d53e5b51664ed.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/unic_char_range-0fd84b7a1c762626.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/unic_char_range-e644337871dfa9de.d",
+      "startB": 5,
+      "lines": 13,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/unic_char_property-d20d1caaaadf999e.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/unic_char_property-50dcd5a1d7e1fdc8.d",
+      "startB": 5,
+      "lines": 12,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/typenum-695ac55b758e59d2.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/typenum-c59604ba8b92a32e.d",
+      "startB": 5,
+      "lines": 14,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/toml_writer-b16d81c0c98368a6.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/toml_writer-ca69b2f2465d61b2.d",
+      "startB": 5,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/toml_parser-9b065db8d82cc468.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/toml_parser-583f70e9267e3170.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/toml_datetime-b1c1354e80bcec20.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/toml_datetime-9efdf79ecd8d1a1a.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/toml-a3a19c380bed8f34.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/toml-124fe28db8dd9d72.d",
+      "startB": 5,
+      "lines": 37,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/tinystr-0a710f6904c0e665.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/tinystr-b859468e4baa3f62.d",
+      "startB": 5,
+      "lines": 10,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/time_core-d8d39a0a2f0315e1.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/time_core-4547bc9ea0725842.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/thiserror-13f83f43ddfca41a.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/thiserror-a22624d7bf0d054d.d",
+      "startB": 5,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/tauri_utils-725ef08013b49b0d.d",
+      "startA": 9,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/tauri_utils-ba219c3394e7b45d.d",
+      "startB": 8,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/tauri_utils-725ef08013b49b0d.d",
+      "startA": 14,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/tauri_utils-ba219c3394e7b45d.d",
+      "startB": 12,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/tauri_utils-725ef08013b49b0d.d",
+      "startA": 21,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/tauri_utils-ba219c3394e7b45d.d",
+      "startB": 18,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/siphasher-d3f4fd0c2a53ad66.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/siphasher-7f65edc382a08acf.d",
+      "startB": 5,
+      "lines": 7,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/sha2-f2542db25c99634f.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/sha2-2f1bab1c21f21c88.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/serde_with-6fe11a181af9d0b4.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/serde_with-e17e4a5593d29a0a.d",
+      "startB": 5,
+      "lines": 28,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/serde_untagged-c874a30463d9c99b.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/serde_untagged-e1fab88a86b71b27.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/serde_json-95ecd062cbdb9625.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/serde_json-4cbcd8fadc528b1c.d",
+      "startB": 5,
+      "lines": 18,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/serde_core-bf5a240ab7068f16.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/serde_core-a56e36a1dcaa9e27.d",
+      "startB": 5,
+      "lines": 21,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/serde-3ef259795d6646b3.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/serde-d107cf3fc6128fe8.d",
+      "startB": 5,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/semver-d55ccfc5ce8db53c.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/semver-79b75e8821b35bae.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/regex_syntax-763c39baae363659.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/regex_syntax-8f23baa713064ae7.d",
+      "startB": 5,
+      "lines": 33,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/regex_automata-e780ff9a1e92144a.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/regex_automata-b018ea0a3f3a4214.d",
+      "startB": 5,
+      "lines": 61,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/regex-e83b910997d09793.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/regex-6a851c7b5219914d.d",
+      "startB": 5,
+      "lines": 13,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/phf-b11fecc1e9e9b21f.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/phf-f717b444581750fa.d",
+      "startB": 5,
+      "lines": 7,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/parking_lot_core-cc28194e1b1c27ae.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/parking_lot_core-ae0ef4bb9c686a75.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/parking_lot-9bd7f71d633e4732.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/parking_lot-a794ce74e0ab588f.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/memchr-a19a0754b0f9a59b.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/memchr-802e7d325a60b4ca.d",
+      "startB": 5,
+      "lines": 16,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/memchr-a19a0754b0f9a59b.d",
+      "startA": 27,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/memchr-802e7d325a60b4ca.d",
+      "startB": 24,
+      "lines": 7,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/log-f270951c153d1d77.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/log-bc9a177378026f69.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/lock_api-5d40f2750473719a.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/lock_api-8ae9c61b49d468b6.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/litemap-5e38e8eb571c05db.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/litemap-25889a38ffc29382.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/libc-853d02e4a95f83a8.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/libc-96e314256d9d2a1a.d",
+      "startB": 5,
+      "lines": 12,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/jsonptr-0303253d3fe58020.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/jsonptr-77acf23e84795cc7.d",
+      "startB": 5,
+      "lines": 11,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/infer-170e78dab3ebadd6.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/infer-ea47e3742e217776.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/idna-36829220c4dcb748.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/idna-512bdb893cd5ad05.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_provider-36b225e72f433767.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_provider-8cad0a6eeca6095b.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_properties_data-e526f215e4a691b7.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_properties_data-3aa37cc62db764c6.d",
+      "startB": 5,
+      "lines": 141,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_properties-21adba3cdf065b83.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_properties-28523310be39b8ab.d",
+      "startB": 5,
+      "lines": 14,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_normalizer_data-6fc461643b537c40.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_normalizer_data-d1999635dbbfcc5b.d",
+      "startB": 5,
+      "lines": 11,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_normalizer-d257bfc248c90eb4.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_normalizer-2597160f82578460.d",
+      "startB": 5,
+      "lines": 6,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_locale_core-6e7ec74f76733626.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_locale_core-1b5a6fe04a8b3d46.d",
+      "startB": 5,
+      "lines": 62,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/icu_collections-67071a1341a65705.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/icu_collections-8fb2bab1c36715ce.d",
+      "startB": 5,
+      "lines": 15,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/http-e367343b7982d1ef.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/http-623ae183835a0d20.d",
+      "startB": 5,
+      "lines": 22,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/heck-e12db18437912e7c.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/heck-f445a6c051e18a98.d",
+      "startB": 5,
+      "lines": 11,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/generic_array-5dfba1c9a78e1ea6.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/generic_array-6c008b05516ed74b.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/erased_serde-dc094c38da59b92c.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/erased_serde-8a5bd05cf374c6d8.d",
+      "startB": 5,
+      "lines": 12,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/digest-c80dc2ab54c35cf7.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/digest-65cb9e449b34e9c2.d",
+      "startB": 5,
+      "lines": 9,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/cfb-78a3c9a99e70dc8c.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/cfb-51aca5fcda450389.d",
+      "startB": 5,
+      "lines": 20,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/bytes-394efa973d3a621d.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/bytes-187b37d8a93ecdaf.d",
+      "startB": 5,
+      "lines": 20,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/brotli_decompressor-8a14f9ce50d13462.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/brotli_decompressor-37a0016f1a870a34.d",
+      "startB": 5,
+      "lines": 18,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/brotli-d828c683e6e8de4c.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/brotli-aa56a301a1ecdfc0.d",
+      "startB": 5,
+      "lines": 52,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/base64-e5cc050039038c59.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/base64-92bc17c27d6be496.d",
+      "startB": 5,
+      "lines": 18,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/anyhow-7c376a2c11f83624.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/anyhow-c0a9cb4fc5b09f63.d",
+      "startB": 5,
+      "lines": 13,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/alloc_no_stdlib-53cf3f3e373c6657.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/alloc_no_stdlib-b6131761b7d1f8cb.d",
+      "startB": 5,
+      "lines": 8,
+      "tokens": 0
+    },
+    {
+      "fileA": "src-tauri/target/debug/deps/aho_corasick-26fb92ab19a0a402.d",
+      "startA": 5,
+      "fileB": "src-tauri/target/aarch64-linux-android/debug/deps/aho_corasick-f3d088d80fc710a0.d",
+      "startB": 5,
+      "lines": 31,
+      "tokens": 0
+    }
+  ],
+  "duplicatedLines": 1137,
+  "totalLines": 8350,
+  "percentage": 13.62
+}
